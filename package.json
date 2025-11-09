@@ -1,0 +1,35 @@
+{
+  "name": "airbnb-clone",
+  "version": "1.0.0",
+  "description": "Airbnb clone application with MongoDB",
+  "main": "airApp.js",
+  "scripts": {
+    "start": "node airApp.js",
+    "dev": "nodemon airApp.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-mongodb-session": "^5.0.0",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.3.0",
+    "mongodb": "^6.3.0",
+    "mongoose": "^8.18.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.14.4",
+    "save": "^2.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "keywords": [
+    "airbnb",
+    "clone",
+    "mongodb",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,55 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+    <main>
+        <div class="group">
+            <div class="auth-card">
+                <h1>Signup to airbnb</h1>
+                <p class="auth-subtitle">Create your account to start exploring stays.</p>
+                <form action="/signup" method="POST">
+                    <%- include('../partials/errors') %>
+
+                    <div class="form-grid">
+                        <div class="form-row">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="First Name" value="<%= oldInput.firstName? oldInput.firstName : '' %>" required/>
+                        </div>
+                        <div class="form-row">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Last Name" value="<%= oldInput.lastName? oldInput.lastName : '' %>" />
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="text" id="email" name="email" placeholder="example123@gmail.com" value="<%= oldInput.email? oldInput.email : '' %>" required/>
+                        <small class="helper">We'll never share your email.</small>
+                    </div>
+                    <div class="form-row">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required/>
+                    </div>
+                    <div class="form-row">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required/>
+                    </div>
+                    <div class="form-row inline">
+                        <p class="row-label">Select user type:</p>
+                        <div class="inline-options pill-options">
+                            <label class="radio-option pill"><input type="radio" name="userType" value="guest" id="guest" checked="<%= oldInput.userType === 'guest' %>"/><span>Guest</span></label>
+                            <label class="radio-option pill"><input type="radio" name="userType" value="host" id="host" checked="<%= oldInput.userType === 'host' %>"/><span>Host</span></label>
+                        </div>
+                    </div>
+                    <div class="form-row terms">
+                        <label class="checkbox-option"><input type="checkbox" name="terms" id="terms" required /> <span>I agree to the terms and conditions</span></label>
+                    </div>
+                    <input class="submit-btn" type="submit" value="Register"/>
+                </form>
+                <div class="auth-footer">
+                    <span>Already have an account?</span>
+                    <a href="/login" class="auth-link">Log in</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

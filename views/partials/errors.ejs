@@ -1,0 +1,8 @@
+<% if (errorMessages && errorMessages.length > 0) { %>
+                        <div class="error">
+                            <strong>Error!</strong>
+                            <% errorMessages.forEach(error =>{ %>
+                                <li><%= error %></li>
+                            <% }) %>
+                        </div>
+<% } %>

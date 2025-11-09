@@ -1,0 +1,41 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+
+    <main>
+        <div class="home-detail-container">
+            <div class="home-image-section">
+                <img src="<%= home.photo %>" alt="<%= home.homeName %>" class="detail-image">
+            </div>
+            
+            <div class="home-info-section">
+                <h1 class="home-title"><%= home.homeName %></h1>
+                
+                <div class="detail-item">
+                    <span class="label">Location:</span>
+                    <span class="value location"><%= home.location %></span>
+                </div>
+                
+                <div class="detail-item">
+                    <span class="label">Price:</span>
+                    <span class="value price">₹<%= home.price %>/night</span>
+                </div>
+                
+                <div class="detail-item">
+                    <span class="label">Rating:</span>
+                    <span class="value rating">⭐ <%= home.rating %></span>
+                </div>
+                
+                <div class="detail-item description-item">
+                    <span class="label">Description:</span>
+                    <p class="value description"><%= home.description %></p>
+                </div>
+                
+                <div class="actions">
+                    <%- include('../partials/favourite',{home:home}) %>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
